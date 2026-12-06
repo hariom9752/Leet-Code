@@ -183,6 +183,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/hariom9752/Leet-Code/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0086-partition-list](https://github.com/hariom9752/Leet-Code/tree/master/0086-partition-list) |
 | [0143-reorder-list](https://github.com/hariom9752/Leet-Code/tree/master/0143-reorder-list) |
+| [0148-sort-list](https://github.com/hariom9752/Leet-Code/tree/master/0148-sort-list) |
 | [0165-compare-version-numbers](https://github.com/hariom9752/Leet-Code/tree/master/0165-compare-version-numbers) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/hariom9752/Leet-Code/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/hariom9752/Leet-Code/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -191,6 +192,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/hariom9752/Leet-Code/tree/master/0049-group-anagrams) |
+| [0148-sort-list](https://github.com/hariom9752/Leet-Code/tree/master/0148-sort-list) |
 | [1202-smallest-string-with-swaps](https://github.com/hariom9752/Leet-Code/tree/master/1202-smallest-string-with-swaps) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/hariom9752/Leet-Code/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1859-sorting-the-sentence](https://github.com/hariom9752/Leet-Code/tree/master/1859-sorting-the-sentence) |
@@ -220,6 +222,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0092-reverse-linked-list-ii](https://github.com/hariom9752/Leet-Code/tree/master/0092-reverse-linked-list-ii) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/hariom9752/Leet-Code/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0143-reorder-list](https://github.com/hariom9752/Leet-Code/tree/master/0143-reorder-list) |
+| [0148-sort-list](https://github.com/hariom9752/Leet-Code/tree/master/0148-sort-list) |
 ## Recursion
 |  |
 | ------- |
@@ -329,10 +332,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0023-merge-k-sorted-lists](https://github.com/hariom9752/Leet-Code/tree/master/0023-merge-k-sorted-lists) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/hariom9752/Leet-Code/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/hariom9752/Leet-Code/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
+| [0148-sort-list](https://github.com/hariom9752/Leet-Code/tree/master/0148-sort-list) |
 ## Merge Sort
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/hariom9752/Leet-Code/tree/master/0023-merge-k-sorted-lists) |
+| [0148-sort-list](https://github.com/hariom9752/Leet-Code/tree/master/0148-sort-list) |
 ## Tournament Sort
 |  |
 | ------- |
