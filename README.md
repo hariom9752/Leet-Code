@@ -182,6 +182,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/hariom9752/Leet-Code/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/hariom9752/Leet-Code/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0086-partition-list](https://github.com/hariom9752/Leet-Code/tree/master/0086-partition-list) |
+| [0143-reorder-list](https://github.com/hariom9752/Leet-Code/tree/master/0143-reorder-list) |
 | [0165-compare-version-numbers](https://github.com/hariom9752/Leet-Code/tree/master/0165-compare-version-numbers) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/hariom9752/Leet-Code/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/hariom9752/Leet-Code/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -218,6 +219,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0086-partition-list](https://github.com/hariom9752/Leet-Code/tree/master/0086-partition-list) |
 | [0092-reverse-linked-list-ii](https://github.com/hariom9752/Leet-Code/tree/master/0092-reverse-linked-list-ii) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/hariom9752/Leet-Code/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
+| [0143-reorder-list](https://github.com/hariom9752/Leet-Code/tree/master/0143-reorder-list) |
 ## Recursion
 |  |
 | ------- |
@@ -225,6 +227,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0010-regular-expression-matching](https://github.com/hariom9752/Leet-Code/tree/master/0010-regular-expression-matching) |
 | [0025-reverse-nodes-in-k-group](https://github.com/hariom9752/Leet-Code/tree/master/0025-reverse-nodes-in-k-group) |
 | [0050-powx-n](https://github.com/hariom9752/Leet-Code/tree/master/0050-powx-n) |
+| [0143-reorder-list](https://github.com/hariom9752/Leet-Code/tree/master/0143-reorder-list) |
 | [3483-unique-3-digit-even-numbers](https://github.com/hariom9752/Leet-Code/tree/master/3483-unique-3-digit-even-numbers) |
 ## Heap (Priority Queue)
 |  |
@@ -289,6 +292,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/hariom9752/Leet-Code/tree/master/0032-longest-valid-parentheses) |
 | [0071-simplify-path](https://github.com/hariom9752/Leet-Code/tree/master/0071-simplify-path) |
+| [0143-reorder-list](https://github.com/hariom9752/Leet-Code/tree/master/0143-reorder-list) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/hariom9752/Leet-Code/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/hariom9752/Leet-Code/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Segment Tree
