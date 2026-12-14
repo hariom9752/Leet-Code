@@ -166,6 +166,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0010-regular-expression-matching](https://github.com/hariom9752/Leet-Code/tree/master/0010-regular-expression-matching) |
 | [0032-longest-valid-parentheses](https://github.com/hariom9752/Leet-Code/tree/master/0032-longest-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/hariom9752/Leet-Code/tree/master/0049-group-anagrams) |
+| [0065-valid-number](https://github.com/hariom9752/Leet-Code/tree/master/0065-valid-number) |
 | [0071-simplify-path](https://github.com/hariom9752/Leet-Code/tree/master/0071-simplify-path) |
 | [0079-word-search](https://github.com/hariom9752/Leet-Code/tree/master/0079-word-search) |
 | [0087-scramble-string](https://github.com/hariom9752/Leet-Code/tree/master/0087-scramble-string) |
