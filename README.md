@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0091-decode-ways](https://github.com/hariom9752/Leet-Code/tree/master/0091-decode-ways) |
 | [0096-unique-binary-search-trees](https://github.com/hariom9752/Leet-Code/tree/master/0096-unique-binary-search-trees) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/hariom9752/Leet-Code/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/hariom9752/Leet-Code/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/hariom9752/Leet-Code/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/hariom9752/Leet-Code/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/hariom9752/Leet-Code/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
@@ -188,6 +189,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1844-replace-all-digits-with-characters](https://github.com/hariom9752/Leet-Code/tree/master/1844-replace-all-digits-with-characters) |
 | [1859-sorting-the-sentence](https://github.com/hariom9752/Leet-Code/tree/master/1859-sorting-the-sentence) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/hariom9752/Leet-Code/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/hariom9752/Leet-Code/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/hariom9752/Leet-Code/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/hariom9752/Leet-Code/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/hariom9752/Leet-Code/tree/master/2243-calculate-digit-sum-of-a-string) |
