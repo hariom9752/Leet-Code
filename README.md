@@ -107,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0090-subsets-ii](https://github.com/hariom9752/Leet-Code/tree/master/0090-subsets-ii) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/hariom9752/Leet-Code/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/hariom9752/Leet-Code/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0200-number-of-islands](https://github.com/hariom9752/Leet-Code/tree/master/0200-number-of-islands) |
 | [0204-count-primes](https://github.com/hariom9752/Leet-Code/tree/master/0204-count-primes) |
 | [0283-move-zeroes](https://github.com/hariom9752/Leet-Code/tree/master/0283-move-zeroes) |
 | [0561-array-partition](https://github.com/hariom9752/Leet-Code/tree/master/0561-array-partition) |
@@ -179,6 +180,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0099-recover-binary-search-tree](https://github.com/hariom9752/Leet-Code/tree/master/0099-recover-binary-search-tree) |
 | [0101-symmetric-tree](https://github.com/hariom9752/Leet-Code/tree/master/0101-symmetric-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/hariom9752/Leet-Code/tree/master/0144-binary-tree-preorder-traversal) |
+| [0200-number-of-islands](https://github.com/hariom9752/Leet-Code/tree/master/0200-number-of-islands) |
 | [0672-bulb-switcher-ii](https://github.com/hariom9752/Leet-Code/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/hariom9752/Leet-Code/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/hariom9752/Leet-Code/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
@@ -299,6 +301,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0101-symmetric-tree](https://github.com/hariom9752/Leet-Code/tree/master/0101-symmetric-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/hariom9752/Leet-Code/tree/master/0102-binary-tree-level-order-traversal) |
+| [0200-number-of-islands](https://github.com/hariom9752/Leet-Code/tree/master/0200-number-of-islands) |
 | [0672-bulb-switcher-ii](https://github.com/hariom9752/Leet-Code/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/hariom9752/Leet-Code/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/hariom9752/Leet-Code/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
@@ -307,6 +310,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Union-Find
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/hariom9752/Leet-Code/tree/master/0200-number-of-islands) |
 | [1202-smallest-string-with-swaps](https://github.com/hariom9752/Leet-Code/tree/master/1202-smallest-string-with-swaps) |
 | [1267-count-servers-that-communicate](https://github.com/hariom9752/Leet-Code/tree/master/1267-count-servers-that-communicate) |
 ## Matrix
@@ -317,6 +321,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0064-minimum-path-sum](https://github.com/hariom9752/Leet-Code/tree/master/0064-minimum-path-sum) |
 | [0074-search-a-2d-matrix](https://github.com/hariom9752/Leet-Code/tree/master/0074-search-a-2d-matrix) |
 | [0079-word-search](https://github.com/hariom9752/Leet-Code/tree/master/0079-word-search) |
+| [0200-number-of-islands](https://github.com/hariom9752/Leet-Code/tree/master/0200-number-of-islands) |
 | [0835-image-overlap](https://github.com/hariom9752/Leet-Code/tree/master/0835-image-overlap) |
 | [1267-count-servers-that-communicate](https://github.com/hariom9752/Leet-Code/tree/master/1267-count-servers-that-communicate) |
 | [1992-find-all-groups-of-farmland](https://github.com/hariom9752/Leet-Code/tree/master/1992-find-all-groups-of-farmland) |
