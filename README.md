@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0166-fraction-to-recurring-decimal](https://github.com/hariom9752/Leet-Code/tree/master/0166-fraction-to-recurring-decimal) |
 | [0171-excel-sheet-column-number](https://github.com/hariom9752/Leet-Code/tree/master/0171-excel-sheet-column-number) |
 | [0172-factorial-trailing-zeroes](https://github.com/hariom9752/Leet-Code/tree/master/0172-factorial-trailing-zeroes) |
+| [0204-count-primes](https://github.com/hariom9752/Leet-Code/tree/master/0204-count-primes) |
 | [0672-bulb-switcher-ii](https://github.com/hariom9752/Leet-Code/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/hariom9752/Leet-Code/tree/master/0836-rectangle-overlap) |
 | [1201-ugly-number-iii](https://github.com/hariom9752/Leet-Code/tree/master/1201-ugly-number-iii) |
@@ -106,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0090-subsets-ii](https://github.com/hariom9752/Leet-Code/tree/master/0090-subsets-ii) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/hariom9752/Leet-Code/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/hariom9752/Leet-Code/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0204-count-primes](https://github.com/hariom9752/Leet-Code/tree/master/0204-count-primes) |
 | [0283-move-zeroes](https://github.com/hariom9752/Leet-Code/tree/master/0283-move-zeroes) |
 | [0561-array-partition](https://github.com/hariom9752/Leet-Code/tree/master/0561-array-partition) |
 | [0835-image-overlap](https://github.com/hariom9752/Leet-Code/tree/master/0835-image-overlap) |
@@ -450,12 +452,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Enumeration
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/hariom9752/Leet-Code/tree/master/0204-count-primes) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/hariom9752/Leet-Code/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3483-unique-3-digit-even-numbers](https://github.com/hariom9752/Leet-Code/tree/master/3483-unique-3-digit-even-numbers) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/hariom9752/Leet-Code/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Number Theory
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/hariom9752/Leet-Code/tree/master/0204-count-primes) |
 | [1201-ugly-number-iii](https://github.com/hariom9752/Leet-Code/tree/master/1201-ugly-number-iii) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/hariom9752/Leet-Code/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Rolling Hash
@@ -535,4 +539,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/hariom9752/Leet-Code/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/hariom9752/Leet-Code/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/hariom9752/Leet-Code/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/hariom9752/Leet-Code/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
