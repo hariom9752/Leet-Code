@@ -163,6 +163,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1189-maximum-number-of-balloons](https://github.com/hariom9752/Leet-Code/tree/master/1189-maximum-number-of-balloons) |
 | [1202-smallest-string-with-swaps](https://github.com/hariom9752/Leet-Code/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/hariom9752/Leet-Code/tree/master/1357-apply-discount-every-n-orders) |
+| [1796-second-largest-digit-in-a-string](https://github.com/hariom9752/Leet-Code/tree/master/1796-second-largest-digit-in-a-string) |
 | [2262-total-appeal-of-a-string](https://github.com/hariom9752/Leet-Code/tree/master/2262-total-appeal-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/hariom9752/Leet-Code/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/hariom9752/Leet-Code/tree/master/2301-match-substring-after-replacement) |
@@ -208,6 +209,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0171-excel-sheet-column-number](https://github.com/hariom9752/Leet-Code/tree/master/0171-excel-sheet-column-number) |
 | [1189-maximum-number-of-balloons](https://github.com/hariom9752/Leet-Code/tree/master/1189-maximum-number-of-balloons) |
 | [1202-smallest-string-with-swaps](https://github.com/hariom9752/Leet-Code/tree/master/1202-smallest-string-with-swaps) |
+| [1796-second-largest-digit-in-a-string](https://github.com/hariom9752/Leet-Code/tree/master/1796-second-largest-digit-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/hariom9752/Leet-Code/tree/master/1844-replace-all-digits-with-characters) |
 | [1859-sorting-the-sentence](https://github.com/hariom9752/Leet-Code/tree/master/1859-sorting-the-sentence) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/hariom9752/Leet-Code/tree/master/1961-check-if-string-is-a-prefix-of-array) |
